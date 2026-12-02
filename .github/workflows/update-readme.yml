@@ -2,10 +2,8 @@ name: Actualitza README amb noves apps PCMAT
 
 on:
   schedule:
-    # S'executa automàticament cada dia a les 06:00 UTC
     - cron: '0 6 * * *'
   workflow_dispatch:
-    # També permet executar-ho manualment amb un clic des de la pestanya Actions
 
 permissions:
   contents: write
@@ -41,7 +39,7 @@ jobs:
             const repos = await res.json();
 
             const apps = repos
-              .filter(r => r.has_pages && r.name.toLowerCase() !== `${USER}.github.io`)
+              .filter(r => r.has_pages && r.name.toLowerCase() !== `${USER}.github.io` && r.name.toLowerCase() !== "pcmat-lab")
               .map(r => {
                 const info = curated[r.name];
                 const pdMatch = r.name.match(/^(PD\d+)/i);
@@ -65,7 +63,7 @@ jobs:
 
 Portal web contenidor que centralitza les aplicacions interactives creades per treballar el **Pensament Computacional i les Matemàtiques (PCMAT)** a l\u0027aula, ordenades de manera automàtica per Proposta Didàctica (de la **PD6** fins a la **PD2**).
 
-🔗 **Accés directe al portal web:** [https://${USER}.github.io/](https://${USER}.github.io/)
+🔗 **Accés directe al portal web:** [https://${USER}.github.io/PCMAT-LAB/](https://${USER}.github.io/PCMAT-LAB/)
 
 ---
 
