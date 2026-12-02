@@ -754,7 +754,8 @@
           const newItems = [];
 
           repos.forEach(repo => {
-            if (repo.name.toLowerCase() === `${GITHUB_USER}.github.io`) return;
+            const repoNameLower = repo.name.toLowerCase();
+if (repoNameLower === `${GITHUB_USER}.github.io` || repoNameLower === "pcmat-lab") return;
             if (!repo.has_pages) return;
             if (knownRepos.has(repo.name.toLowerCase())) return;
 
