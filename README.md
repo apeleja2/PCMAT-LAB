@@ -3,7 +3,7 @@
 
 Portal web contenidor que centralitza les aplicacions interactives creades per treballar el **Pensament Computacional i les Matemàtiques (PCMAT)** a l'aula, ordenades cronològicament per Proposta Didàctica (de la **PD6** fins a la **PD2**).
 
-🔗 **Accés directe al portal web:** [https://apeleja2.github.io/](https://apeleja2.github.io/)
+🔗 **Accés directe al portal web:** [https://apeleja2.github.io/](https://apeleja2.github.io/PCMAT-LAB/)
 
 ---
 
